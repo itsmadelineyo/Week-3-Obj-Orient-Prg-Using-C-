@@ -1,0 +1,11 @@
+﻿Build started at 3:11 PM...
+1>------ Build started: Project: Dorse_Project, Configuration: Debug Any CPU ------
+1>Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+1>C:\Users\madis\Desktop\School\Fall 2025\Obj-Orient Prg using C#\Week 3 - Programming Lab - Madison Dorse\Dorse_Solution\Dorse_Project\frmDorse.Designer.cs(407,30,407,43): warning CS0169: The field 'frmDorse.button1_Click' is never used
+1>C:\Users\madis\Desktop\School\Fall 2025\Obj-Orient Prg using C#\Week 3 - Programming Lab - Madison Dorse\Dorse_Solution\Dorse_Project\frmDorse.Designer.cs(406,30,406,42): warning CS0649: Field 'frmDorse.btnRed_Click' is never assigned to, and will always have its default value null
+1>C:\Users\madis\Desktop\School\Fall 2025\Obj-Orient Prg using C#\Week 3 - Programming Lab - Madison Dorse\Dorse_Solution\Dorse_Project\frmDorse.Designer.cs(409,34,409,50): warning CS0169: The field 'frmDorse.tableLayoutPanel' is never used
+1>C:\Users\madis\Desktop\School\Fall 2025\Obj-Orient Prg using C#\Week 3 - Programming Lab - Madison Dorse\Dorse_Solution\Dorse_Project\frmDorse.Designer.cs(408,34,408,51): warning CS0169: The field 'frmDorse.TableLayoutPanel3' is never used
+1>Dorse_Project -> C:\Users\madis\Desktop\School\Fall 2025\Obj-Orient Prg using C#\Week 3 - Programming Lab - Madison Dorse\Dorse_Solution\Dorse_Project\bin\Debug\net8.0-windows\Dorse_Project.dll
+1>Done building project "Dorse_Project.csproj".
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 3:11 PM and took 00.513 seconds ==========
